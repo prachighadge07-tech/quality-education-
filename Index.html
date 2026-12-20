@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShikshaSetu - Quality Education</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">📚 ShikshaSetu</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#quiz">Quiz</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h1>Education is the Key to Success!</h1>
+        <p>Learn new skills, explore knowledge and build
+        a better future with ShikshaSetu.</p>
+        <a href="#courses" class="btn">Explore Courses</a>
+    </div>
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=700"
+        alt="Students studying">
+    </div>
+</section>
+
+<section id="about">
+    <h2>About ShikshaSetu</h2>
+    <p>
+        ShikshaSetu is an online education platform that
+        provides free learning resources to students.
+        Our mission is to make quality education accessible
+        to everyone.
+    </p>
+</section>
+
+<section id="courses">
+    <h2>Our Popular Courses</h2>
+
+    <div class="course-container">
+
+        <div class="course-card">
+            <img src="https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=500"
+            alt="HTML">
+            <h3>HTML & CSS</h3>
+            <p>Learn website designing from basics.</p>
+            <button onclick="enroll('HTML & CSS')">Start Learning</button>
+        </div>
+
+        <div class="course-card">
+            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=500"
+            alt="Python">
+            <h3>Python Programming</h3>
+            <p>Learn programming with Python.</p>
+            <button onclick="enroll('Python Programming')">Start Learning</button>
+        </div>
+
+        <div class="course-card">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500"
+            alt="JavaScript">
+            <h3>JavaScript</h3>
+            <p>Learn interactive web development.</p>
+            <button onclick="enroll('JavaScript')">Start Learning</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="quiz">
+    <h2>Test Your Knowledge</h2>
+    <div class="quiz-box">
+        <h3>What does HTML stand for?</h3>
+        <button onclick="checkAnswer(false)">High Text Machine Language</button>
+        <button onclick="checkAnswer(true)">Hyper Text Markup Language</button>
+        <button onclick="checkAnswer(false)">Home Tool Markup Language</button>
+        <p id="result"></p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 ShikshaSetu | Quality Education for Everyone</p>
+    <p>Supporting United Nations SDG Goal 4</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
